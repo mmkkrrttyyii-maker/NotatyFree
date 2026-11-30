@@ -1,0 +1,7 @@
+-keep class com.sun.jna.** { *; }
+-keep class * implements com.sun.jna.** { *; }
+-keep class org.vosk.** { *; }
+-keep class com.googlecode.tesseract.android.** { *; }
+-keep class com.googlecode.leptonica.android.** { *; }
+-keep class com.tom_roush.pdfbox.** { *; }
+-keep class com.google.mediapipe.** { *; }
